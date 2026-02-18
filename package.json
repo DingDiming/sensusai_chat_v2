@@ -1,0 +1,18 @@
+{
+  "name": "sensusai_chat_v2",
+  "version": "0.3.0",
+  "private": true,
+  "main": "index.js",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "channels": [
+      "sensusai_chat_v2"
+    ],
+    "installDependencies": true
+  },
+  "dependencies": {
+    "ws": "^8.17.1"
+  }
+}
